@@ -1,0 +1,2 @@
+# Omnivault
+Obsidian Vault
